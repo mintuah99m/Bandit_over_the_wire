@@ -7,26 +7,35 @@ ls
 cat readme
 
 **level-1**
-
 ls
+
 cat ./-
+
 
 **level-2**
 
 ls -la
+
 cat ./'--spaces in this filename--'
  
+
 **level-3**
 
 ls -la
+
 cd inhere
+
 cat ...Hiding-From-You
 
 **level-4**
 ls -la
+
 cd inhere
+
 ls -la
+
 file ./*       (it will show which file in has data ASCII text)
+
 cat ./-file07
 
 
