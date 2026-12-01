@@ -1,19 +1,22 @@
 ssh bandit16@bandit.labs.overthewire.org -p 2220
 
+**level-0**
 
-##level-0##
 ls
 cat readme
 
-##level-1##
+**level-1**
+
 ls
 cat ./-
 
-##level-2##
+**level-2**
+
 ls -la
 cat ./'--spaces in this filename--'
  
 **level-3**
+
 ls -la
 cd inhere
 cat ...Hiding-From-You
@@ -34,7 +37,7 @@ ls -la
 find -readable -size 1033c ! -executable
 cat ./maybehere07/.file2
 
-level-6
+**level-6**
 
 ls -la
 find / -user bandit7 -group bandit6 -size 33c
