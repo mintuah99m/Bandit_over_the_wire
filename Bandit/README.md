@@ -7,6 +7,7 @@ ls
 cat readme
 
 **level-1**
+
 ls
 
 cat ./-
@@ -28,6 +29,7 @@ cd inhere
 cat ...Hiding-From-You
 
 **level-4**
+
 ls -la
 
 cd inhere
@@ -42,106 +44,176 @@ cat ./-file07
 **level-5**
 
 ls -la
+
 cd inhere
+
 ls -la
+
 find -readable -size 1033c ! -executable
+
 cat ./maybehere07/.file2
+
 
 **level-6**
 
 ls -la
+
 find / -user bandit7 -group bandit6 -size 33c
+
 cat /var/lib/dpkg/info/bandit7.password
+
 Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
 
 
-level-7
+**level-7**
 
 ls -la
-cat data.txt (its a big file so use grep certain word)
+
+cat data.txt        (its a big file so use grep certain word)
+
 ctrl+c
+
 cat data.txt | grep millionth
 
-level-8
+**level-8**
+
 ls -la
-cat data.txt (its also big file but you can use command sort)
+
+cat data.txt            (its also big file but you can use command sort)
+
 whatis sort
+
 sort data.txt | uniq -u
 
-level-9
+**level-9**
+
 ls -la
+
 cat data.txt
+
 strings data.txt
 
-level-10
+**level-10**
+
 ls -la
+
 cat data.txt
+
 echo "VGhlIHBhc3N3b3JkIGlzIHBZZk9ZNkh3VXNEajVyTDlVdnloVTdNQ212OHZONVJvCg==" | base64 -d     (This is base64 encode you can decode by cyber chef)
 
 
-level-11
+**level-11**
+
 ls -la
+
 cat data.txt
+
 cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' (This is rot13 chipper you can decode by cyber chef and also use rot13 online decoder Tool)
-GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
 
 
+**level-12**
 
-
-level-12
 ls -la
+
 cd /tmp
+
 mkdir level12
+
 cp ~/data.txt .
+
 cat data.txt | head 10
+
 xxd -r data.txt n1
+
 ls
+
 file n1
+
 mv n1 n1.gz
+
 gzip -d n1.gz
+
 ls
+
 file n1
+
 mv n1 n1.bz2
+
 bzip2 -d n1.bz2
+
 ls
+
 file n1
+
 mv n1 n1.gz
+
 gzip -d n1.gz
+
 ls
+
 file n1
+
 mv n1 n1.tar
+
 tar -xf n1.tar
+
 ls
+
 file data5.bin
+
 tar -xf data5.bin
+
 ls
+
 file data6.bin
+
 bzip2 -d data6.bin
+
 ls
+
 file data6.bin.out
+
 tar -xf data6.bin.out
+
 ls
+
 file data8.bin
+
 gzip -d data8.bin
+
 ls
+
 mv data8.bin data8.gz
+
 gzip -d data8.gz
+
 ls
+
 cat data8
 
 
-(level 13)
+**(level 13)**
+
 scp -P 2220 bandit13@bandit.labs.overthewire.org:/home/bandit13/sshkey.private .
+
 FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+
 chmod 600 sshkey.private
+
 ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
 
-or
+**or**
+
 ls
+
 cat sshkey.private
+
 nano id_rsa
+
 chmod 600 id_rsa
+
 ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
+
 last 3 command will run on local machine
 
 level-14
