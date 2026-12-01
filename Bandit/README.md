@@ -13,14 +13,14 @@ ls
 cat ./-
 
 
-**level-2**
+## level-2 ##
 
 ls -la
 
 cat ./'--spaces in this filename--'
  
 
-**level-3**
+## level-3 ##
 
 ls -la
 
@@ -28,7 +28,7 @@ cd inhere
 
 cat ...Hiding-From-You
 
-**level-4**
+## level-4 ##
 
 ls -la
 
@@ -41,7 +41,7 @@ file ./*       (it will show which file in has data ASCII text)
 cat ./-file07
 
 
-**level-5**
+## level-5 ##
 
 ls -la
 
@@ -54,7 +54,7 @@ find -readable -size 1033c ! -executable
 cat ./maybehere07/.file2
 
 
-**level-6**
+## level-6 ##
 
 ls -la
 
@@ -75,7 +75,7 @@ ctrl+c
 
 cat data.txt | grep millionth
 
-**level-8**
+## level-8 ##
 
 ls -la
 
@@ -85,7 +85,7 @@ whatis sort
 
 sort data.txt | uniq -u
 
-**level-9**
+## level-9 ##
 
 ls -la
 
@@ -93,7 +93,7 @@ cat data.txt
 
 strings data.txt
 
-**level-10**
+## level-10 ##
 
 ls -la
 
@@ -102,7 +102,7 @@ cat data.txt
 echo "VGhlIHBhc3N3b3JkIGlzIHBZZk9ZNkh3VXNEajVyTDlVdnloVTdNQ212OHZONVJvCg==" | base64 -d     (This is base64 encode you can decode by cyber chef)
 
 
-**level-11**
+## level-11 ##
 
 ls -la
 
@@ -111,7 +111,7 @@ cat data.txt
 cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' (This is rot13 chipper you can decode by cyber chef and also use rot13 online decoder Tool)
 
 
-**level-12**
+## level-12 ##
 
 ls -la
 
@@ -192,7 +192,7 @@ ls
 cat data8
 
 
-**(level 13)**
+## level 13 ##
 
 scp -P 2220 bandit13@bandit.labs.overthewire.org:/home/bandit13/sshkey.private .
 
@@ -202,7 +202,7 @@ chmod 600 sshkey.private
 
 ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
 
-**or**
+## or ##
 
 ls
 
@@ -216,24 +216,32 @@ ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
 
 last 3 command will run on local machine
 
-##level-14
+## level-14 ##
 
 cat /etc/bandit_pass/bandit14 | nc localhost 30000
 
 
-##level-15
+## level-15 ##
 
 openssl s_client -connect localhost:30001
+
 pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7 (previous passwords)
 
 
-level 16
+## level-16 ##
+
 nmap -sV -T4 -p 31000-32000 localhost (This command will be execute in bandit website page.)
+
 echo 'kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx' | openssl s_client -quiet -connect localhost:31790
+
 (This command will show RSA PRIVATE KEY then you will copy RSA PRIVATE KEY then you will go to nano vim or mousepad editor create a file and save the RSA PRIVATE KEY then you will permission the file.Permission and others work will be execute in your local machine terminal.)
+
 chmod 600 sshkey.txt
+
 ssh -i ssh1.txt bandit17@bandit.labs.overthewire.org -p 2220
+
 ssh bandit17@bandit.labs.overthewire.org -p 2220 -i ssh.txt
+
 (When you run this command you could login bandit17)
 
 cat /etc/bandit_pass/bandit17          (For showing result)
