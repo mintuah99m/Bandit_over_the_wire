@@ -216,10 +216,13 @@ ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
 
 last 3 command will run on local machine
 
-level-14
+##level-14
+
 cat /etc/bandit_pass/bandit14 | nc localhost 30000
 
-level-15
+
+##level-15
+
 openssl s_client -connect localhost:30001
 pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7 (previous passwords)
 
