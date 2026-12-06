@@ -367,6 +367,7 @@ When you run this command then you will get a output
 ```bash
 cat /etc/bandit_pass/bandit17          
 ```
+```bash
 output
 bwhen youn run ls command you could saw passwords.new and passwords.old.then if run diff command you also again you could saw two passwords.One passwords is correct for going next level.Then copy the wwrite password and go to the your local machine's terminal and type {sshandit18@bandit.labs.overthewire.org -p 2220} and then press copying passwords and you could saw as a result.
 Byebye !
@@ -374,155 +375,223 @@ Connection to bandit.labs.overthewire.org closed.
 And then again you will type {ssh bandit18@bandit.labs.overthewire.org -p 2220 "ls" }.Then again type copying password and as a resul you cold saw "readme" and then again type
 {ssh bandit18@bandit.labs.overthewire.org -p 2220 'cat readme'}. All work will be execute in local machine terminal without  this command (diff passwords.new and passwords.old).
 Within the whole work bandit level 17 and bandit level 18 will be complete.
-
+```
 
 
 ## Level-19 ##
 
+```bash
 ./bandit20-do cat /etc/bandit_pass/bandit20   
-
+```
+```bash
 ls (suconnect)
-
+```
+```bash
 netstat -tulpn
-
+```
+```bash
 echo '0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO' | nc -lvnp 1234 &
-
+```
+```bash
 netstat -tulpn   (When echo command is running)
+```
 
 
 ## Level-20 ##
 
+```bash
 ./suconnect 1234                         
-
+```
+```bash
 ls /etc/cron.d/
-
+```
+```bash
 cat /etc/cron.d/cronjob_bandit22
-
+```
+```bash
 cat /usr/bin/cronjob_bandit22.sh
-
+```
+```bash
 cat /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv   
+```
 
 
 ## Level-21 ##
 
+```bash
 ls /etc/cron.d/
-
+```
+```bash
 cat /etc/cron.d/cronjob_bandit23
-
+```
+```bash
 cat /usr/bin/cronjob_bandit23.sh
-
+```
+```bash
 echo 'I am user bandit23' | md5sum
-
+```
+```bash
 cat /tmp/.............                      
+```
 
 
 ## Level-22 ##
 
+```bash
 ls /etc/cron.d/
-
+```
+```bash
 cat /etc/cron.d/cronjob_bandit24
-
+```
+```bash
 cat /usr/bin/cronjob_bandit24.sh
-
+```
+```bash
 cd /var/spool/bandit24/foo
-
+```
+```bash
 echo "cat /etc/bandit_pass/bandit24 > /tmp/syful_test.txt" > syful.sh
-
+```
+```bash
 ls syful.sh
-
+```
+```bash
 cat /tmp/syful_test.txt                   
+```
 
 
 ## Level-23 ##
 
+```bash
 mkdir /tmp/minto004
-
+```
+```bash
 cd /tmp/minto004
-
+```
+```bash
 nano brute_force004.sh
-
+```
+```bash
 #!/bin/bash
 passwords=previous password
 for pincode in {0000..9999}; do
 
 	echo "$passwords $pincode"
 done | nc localhost 30002 | grep -v "wrong"
-
+```
+```bash
 chmod 777 brute_force004.sh
-
+```
+```bash
 ./brute_force004.sh
+```
+
 
  ## Level-24 ##
 
+```bash
 scp -P 2220 bandit25@bandit.labs.overthewire.org:/home/bandit25/bandit26.sshkey ./bandit26_key_file
-
+```
+```bash
 chmod 600 bandit26_key_file
-
+```
+```bash
 ssh -i bandit26_key_file bandit26@bandit.labs.overthewire.org -p 2220
+```
 (close the terminal for --more-- command)
 
 vi type and go to the vim editor and make shell
 
+```bash
+vim
+```
+```bash
 :set shell=/bin/bash   (type Enter)
 
 :shell                  (type Enter)
-
+```
+```bash
 cat /etc/bandit_pass/bandit26
+```
 
 
 ## Level-25 ##
 
+```bash
 solve the 26 here when you connect 26 collect password for 27 then connect 27 otherwise 26 is not connectable directly.
+```
 
 
 ## Level-26 ##
 
+```bash
 ./bandit27-do cat /etc/bandit_pass/bandit27   
-
+```
+```bash
 git clone ssh://bandit27-git@bandit.labs.overthewire.org:2220/home/bandit27-git/repo
-
+```
+```bash
 previous passwords upsNCc7vzaRDx6oZC6GiR6ERwe1MowGB
-
+```
+```bash
 ls
-
+```
+```bash
 find repo
-
+```
+```bash
 ls
-
+```
+```bash
 README
-
+```
+```bash
 cat README
+```
 
 
 ## Level-27 ##
 
-work will be execute in local terminal in your machine  
 
+work will be execute in local terminal in your machine  
 (cat /etc/bandit_pass/bandit28) (this command use bandit websit)  if current passwords is no working then run this command and show passwords will be accepted.
 
+```bash
 git clone ssh://bandit28-git@bandit.labs.overthewire.org:2220/home/bandit28-git/repo
-
+```
+```bash
 previous passwords
-
+```
+```bash
 ls
-
+```
+```bash
 find repo
-
+```
+```bash
 ls
-
+```
+```bash
 README.md
-
+```
+```bash
 cat README.md
-
+```
+```bash
 git log
-
+```
+```bash
 git show commit 3
-
+```
+```bash
 git show commit 2
-
+```
+```bash
 git show commit 1
-
+```
+```bash
 then show passwords
+```
 
 All work will be execute in your local machine terminal 
 
@@ -531,31 +600,45 @@ All work will be execute in your local machine terminal
 
 (cat /etc/bandit_pass/bandit29) (this command use bandit websit)  if current passwords is no working then run this command and show passwords will be accepted.
 
+```bash
 git clone ssh://bandit29-git@bandit.labs.overthewire.org:2220/home/bandit29-git/repo
-
+```
+```bash
 previous passwords
-
+```
+```bash
 ls
-
+```
+```bash
 find repo
-
+```
+```bash
 ls
-
+```
+```bash
 README.md
-
+```
+```bash
 cat README.md
-
+```
+```bash
 git branch
-
+```
+```bash
 git branch -a
-
+```
+```bash
 git checkout dev
-
+```
+```bash
 git branch -a
-
+```
+```bash
 cat README.md
-
+```
+```bash
 then show passwords
+```
 
 
 ## Level-29 ##
@@ -564,26 +647,36 @@ All work will be execute in your local machine terminal
 
 (cat /etc/bandit_pass/bandit29) (this command use bandit websit)  if current passwords is no working then run this command and show passwords will be accepted.
 
+```bash
 git clone ssh://bandit30-git@bandit.labs.overthewire.org:2220/home/bandit30-git/repo
-
+```
+```bash
 previous passwords
-
+```
+```bash
 ls
-
+```
+```bash
 find repo
-
+```
+```bash
 ls
-
+```
+```bash
 README.md
-
+```
+```bash
 cat README.md
-
+```
+```bash
 git tag
-
+```
+```bash
 git show secret
-
+```
+```bash
 then show passwords
-
+```
 
 ## Level-30 ##
 
