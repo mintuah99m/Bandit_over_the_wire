@@ -1,4 +1,10 @@
-ssh bandit16@bandit.labs.overthewire.org -p 2220
+```bash
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+```
+Bandit Passwords
+```bash
+0
+```
 
 ## Level-0 ##
 ```bash
@@ -136,8 +142,10 @@ ls -la
 ```bash
 cat data.txt
 ```
+(This is base64 encode you can decode by cyber chef)
+
 ```bash
-echo "VGhlIHBhc3N3b3JkIGlzIHBZZk9ZNkh3VXNEajVyTDlVdnloVTdNQ212OHZONVJvCg==" | base64 -d     (This is base64 encode you can decode by cyber chef)
+echo "VGhlIHBhc3N3b3JkIGlzIHBZZk9ZNkh3VXNEajVyTDlVdnloVTdNQ212OHZONVJvCg==" | base64 -d     
 ```
 
 ## Level-11 ##
@@ -152,144 +160,214 @@ cat data.txt
 (This is rot13 chipper you can decode by cyber chef and also use rot13 online decoder Tool)
 
 ```bash
-cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' (This is rot13 chipper you can decode by cyber chef and also use rot13 online decoder Tool)
+cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' 
 ```
 
 ## Level-12 ##
 
+```bash
 ls -la
-
+```
+```bash
 cd /tmp
-
+```
+```bash
 mkdir level12
-
+```
+```bash
 cp ~/data.txt .
-
+```
+```bash
 cat data.txt | head 10
-
+```
+```bash
 xxd -r data.txt n1
-
+```
+```bash
 ls
-
+```
+```bash
 file n1
-
+```
+```bash
 mv n1 n1.gz
-
+```
+```bash
 gzip -d n1.gz
-
+```
+```bash
 ls
-
+```
+```bash
 file n1
-
+```
+```bash
 mv n1 n1.bz2
-
+```
+```bash
 bzip2 -d n1.bz2
-
+```
+```bash
 ls
-
+```
+```bash
 file n1
-
+```
+```bash
 mv n1 n1.gz
-
+```
+```bash
 gzip -d n1.gz
-
+```
+```bash
 ls
-
+```
+```bash
 file n1
-
+```
+```bash
 mv n1 n1.tar
-
+```
+```bash
 tar -xf n1.tar
-
+```
+```bash
 ls
-
+```
+```bash
 file data5.bin
-
+```
+```bash
 tar -xf data5.bin
-
+```
+```bash
 ls
-
+```
+```bash
 file data6.bin
-
+```
+```bash
 bzip2 -d data6.bin
-
+```
+```bash
 ls
-
+```
+```bash
 file data6.bin.out
-
+```
+```bash
 tar -xf data6.bin.out
-
+```
+```bash
 ls
-
+```
+```bash
 file data8.bin
-
+```
+```bash
 gzip -d data8.bin
-
+```
+```bash
 ls
-
+```
+```bash
 mv data8.bin data8.gz
-
+```
+```bash
 gzip -d data8.gz
-
+```
+```bash
 ls
-
+```
+```bash
 cat data8
+```
 
 
 ## Level 13 ##
 
+```bash
 scp -P 2220 bandit13@bandit.labs.overthewire.org:/home/bandit13/sshkey.private .
-
+```
+```bash
 FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
-
+```
+```bash
 chmod 600 sshkey.private
-
+```
+```bash
 ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
+```
 
 ## or ##
 
+```bash
 ls
-
+```
+```bash
 cat sshkey.private
-
+```
+```bash
 nano id_rsa
-
+```
+```bash
 chmod 600 id_rsa
-
+```
+```bash
 ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
+```
+(last 3 command will run on local machine)
 
-last 3 command will run on local machine
 
 ## Level-14 ##
 
+```bash
 cat /etc/bandit_pass/bandit14 | nc localhost 30000
+```
+One Command is Enough For This Level
 
 
 ## Level-15 ##
 
+```bash
 openssl s_client -connect localhost:30001
-
-pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7 (previous passwords)
+```
+```bash
+pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7             (previous passwords)
+```
 
 
 ## Level-16 ##
 
+```bash
 nmap -sV -T4 -p 31000-32000 localhost (This command will be execute in bandit website page.)
-
-echo 'kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx' | openssl s_client -quiet -connect localhost:31790
+```
 
 (This command will show RSA PRIVATE KEY then you will copy RSA PRIVATE KEY then you will go to nano vim or mousepad editor create a file and save the RSA PRIVATE KEY then you will permission the file.Permission and others work will be execute in your local machine terminal.)
 
+
+```bash
+echo 'kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx' | openssl s_client -quiet -connect localhost:31790
+```
+```bash
 chmod 600 sshkey.txt
-
+```
+```bash
 ssh -i ssh1.txt bandit17@bandit.labs.overthewire.org -p 2220
-
-ssh bandit17@bandit.labs.overthewire.org -p 2220 -i ssh.txt
+```
 
 (When you run this command you could login bandit17)
 
-cat /etc/bandit_pass/bandit17          (For showing result)
+```bash
+ssh bandit17@bandit.labs.overthewire.org -p 2220 -i ssh.txt
+```
 
+When you run this command then you will get a output
+
+```bash
+cat /etc/bandit_pass/bandit17          
+```
+output
 bwhen youn run ls command you could saw passwords.new and passwords.old.then if run diff command you also again you could saw two passwords.One passwords is correct for going next level.Then copy the wwrite password and go to the your local machine's terminal and type {sshandit18@bandit.labs.overthewire.org -p 2220} and then press copying passwords and you could saw as a result.
 Byebye !
 Connection to bandit.labs.overthewire.org closed.
