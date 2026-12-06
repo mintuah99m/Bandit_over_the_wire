@@ -1,115 +1,159 @@
 ssh bandit16@bandit.labs.overthewire.org -p 2220
 
 ## Level-0 ##
-
+```bash
 ls
-
+```
+```bash
 cat readme
+```
 
 ## Level-1 ##
 
+```bash
 ls
-
+```
+```bash
 cat ./-
-
+```
 
 ## Level-2 ##
 
+```bash
 ls -la
-
+```
+```bash
 cat ./'--spaces in this filename--'
- 
+ ```
 
 ## Level-3 ##
 
+```bash
 ls -la
-
+```
+```bash
 cd inhere
-
+```
+```bash
 cat ...Hiding-From-You
+```
 
 ## Level-4 ##
 
+```bash
 ls -la
-
+```
+```bash
 cd inhere
-
+```
+```bash
 ls -la
-
+```
+```bash
 file ./*       (it will show which file in has data ASCII text)
-
+```
+```bash
 cat ./-file07
-
+```
 
 ## Level-5 ##
 
+```bash
 ls -la
-
+```
+```bash
 cd inhere
-
+```
+```bash
 ls -la
-
+```
+```bash
 find -readable -size 1033c ! -executable
-
+```
+```bash
 cat ./maybehere07/.file2
-
+```
 
 ## Level-6 ##
 
+```bash
 ls -la
-
+```
+```bash
 find / -user bandit7 -group bandit6 -size 33c
-
+```
+```bash
 cat /var/lib/dpkg/info/bandit7.password
-
-Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
-
+```
 
 ## Level-7 ##
 
+```bash
 ls -la
-
+```
+```bash
 cat data.txt        (its a big file so use grep certain word)
-
+```
+```bash
 ctrl+c
-
+```
+```bash
 cat data.txt | grep millionth
+```
 
 ## Level-8 ##
 
+```bash
 ls -la
-
+```
+```bash
 cat data.txt            (its also big file but you can use command sort)
-
+```
+```bash
 whatis sort
-
+```
+```bash
 sort data.txt | uniq -u
+```
 
 ## Level-9 ##
 
+```bash
 ls -la
-
+```
+```bash
 cat data.txt
-
+```
+```bash
 strings data.txt
+```
 
 ## Level-10 ##
 
+```bash
 ls -la
-
+```
+```bash
 cat data.txt
-
+```
+```bash
 echo "VGhlIHBhc3N3b3JkIGlzIHBZZk9ZNkh3VXNEajVyTDlVdnloVTdNQ212OHZONVJvCg==" | base64 -d     (This is base64 encode you can decode by cyber chef)
-
+```
 
 ## Level-11 ##
 
+```bash
 ls -la
-
+```
+```bash
 cat data.txt
+```
 
+(This is rot13 chipper you can decode by cyber chef and also use rot13 online decoder Tool)
+
+```bash
 cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' (This is rot13 chipper you can decode by cyber chef and also use rot13 online decoder Tool)
-
+```
 
 ## Level-12 ##
 
